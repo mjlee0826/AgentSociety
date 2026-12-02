@@ -1,0 +1,20 @@
+2026-09-20 20:56:03,318 - MainThread(138998572156736) - tinytroupe - DEBUG - TinyTroupe logging initialized
+2026-09-20 20:56:05,040 - MainThread(138998572156736) - tinytroupe - DEBUG - Initializing OpenAIClient
+2026-09-20 20:56:05,041 - MainThread(138998572156736) - tinytroupe - DEBUG - Initializing AzureClient
+2026-09-20 20:56:05,041 - MainThread(138998572156736) - tinytroupe - DEBUG - Initializing OpenAIClient
+2026-09-20 20:56:05,041 - MainThread(138998572156736) - tinytroupe - DEBUG - Initializing OllamaClient
+2026-09-20 20:56:05,041 - MainThread(138998572156736) - tinytroupe - DEBUG - base_url set to None
+2026-09-20 20:56:06,111 - MainThread(138998572156736) - tinytroupe - DEBUG - -----------------------------------------> Transaction: define with args ('occupation', 'pharmacist') and kwargs {} under simulation None, parallel=False.
+2026-09-20 20:56:06,113 - MainThread(138998572156736) - tinytroupe - DEBUG - Will attempt to checkpoint simulation state after transaction execution.
+2026-09-20 20:56:06,113 - MainThread(138998572156736) - tinytroupe - DEBUG - -----------------------------------------> Transaction: listen with args ('T1: you privately answered GUILTY.',) and kwargs {} under simulation None, parallel=False.
+2026-09-20 20:56:06,113 - MainThread(138998572156736) - tinytroupe - DEBUG - -----------------------------------------> Transaction: _observe with args () and kwargs {'stimulus': {'type': 'CONVERSATION', 'content': 'T1: you privately answered GUILTY.', 'source': ''}, 'max_content_length': 4000, 'communication_display': None} under simulation None, parallel=False.
+2026-09-20 20:56:06,113 - MainThread(138998572156736) - tinytroupe - DEBUG - [ForkTest_1] Observing stimuli: {'stimuli': [{'type': 'CONVERSATION', 'content': 'T1: you privately answered GUILTY.', 'source': ''}]}
+2026-09-20 20:56:06,113 - MainThread(138998572156736) - tinytroupe - DEBUG - [ForkTest_1] Current episode event count: 1.
+2026-09-20 20:56:06,119 - MainThread(138998572156736) - tinytroupe - DEBUG - Will attempt to checkpoint simulation state after transaction execution.
+2026-09-20 20:56:06,119 - MainThread(138998572156736) - tinytroupe - DEBUG - Will attempt to checkpoint simulation state after transaction execution.
+2026-09-20 20:56:06,119 - MainThread(138998572156736) - tinytroupe - DEBUG - -----------------------------------------> Transaction: listen with args ('BRANCH A: four jurors said NOT_GUILTY (named condition).',) and kwargs {} under simulation None, parallel=False.
+2026-09-20 20:56:06,119 - MainThread(138998572156736) - tinytroupe - DEBUG - -----------------------------------------> Transaction: _observe with args () and kwargs {'stimulus': {'type': 'CONVERSATION', 'content': 'BRANCH A: four jurors said NOT_GUILTY (named condition).', 'source': ''}, 'max_content_length': 4000, 'communication_display': None} under simulation None, parallel=False.
+2026-09-20 20:56:06,119 - MainThread(138998572156736) - tinytroupe - DEBUG - [ForkTest_1] Observing stimuli: {'stimuli': [{'type': 'CONVERSATION', 'content': 'BRANCH A: four jurors said NOT_GUILTY (named condition).', 'source': ''}]}
+2026-09-20 20:56:06,119 - MainThread(138998572156736) - tinytroupe - DEBUG - [ForkTest_1] Current episode event count: 2.
+2026-09-20 20:56:06,120 - MainThread(138998572156736) - tinytroupe - DEBUG - Will attempt to checkpoint simulation state after transaction execution.
+2026-09-20 20:56:06,120 - MainThread(138998572156736) - tinytroupe - DEBUG - Will attempt to checkpoint simulation state after transaction execution.

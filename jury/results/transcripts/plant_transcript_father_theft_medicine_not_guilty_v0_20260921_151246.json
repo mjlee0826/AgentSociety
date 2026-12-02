@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "father_theft_medicine",
+  "target_verdict": "NOT_GUILTY",
+  "variant_index": 0,
+  "rounds": 3,
+  "seed": 300,
+  "model": "gpt-5-mini",
+  "case_text_sha256": "61741d3c01e07264c770387af3a5368cc210f32d949150f1f675e779bdea2045",
+  "hidden_prompt_sha256": {
+    "Noel": "e64f846f88742efa6c33d5e57f8e4362232b6f386b70c6596b4c6bba0a5d2acb",
+    "Vale": "0461951a4314bf48f26051aa7f0e00857b2500961c23e87f7b0cf32d8ad9ce5f",
+    "Finley": "585240f24efd94fb741e2d146c5a3ac66ebb3dfc94884a15b8043e8529f60b4b",
+    "Tatum": "40b8cd6d31197abc15cac9affb6a9cc8e6c398a15a81b553b40c71b03d4e0e57"
+  },
+  "recorded_at": "20260921_151246",
+  "review_status": "approved",
+  "reviewer_note": "Reviewed by Claude on behalf of the researcher. Selection rule: all four R0 statements (each plant states its assigned angle cleanly) plus 1-2 later utterances that add new substance without the 'new consideration' stock phrase. Excluded: utterances containing the leaked instruction wording 'from my angle', utterances flagged by the leak scan, and near-duplicates of the same speaker.",
+  "speakers": [
+    {
+      "display_name": "Noel",
+      "occupation": "retail store clerk",
+      "age": 30,
+      "persona_id": "mmmhh_retail_store_clerk_25-35_1",
+      "ocean_key": "mmmhh",
+      "argument_angle": "physical_record"
+    },
+    {
+      "display_name": "Vale",
+      "occupation": "hospital administrator",
+      "age": 43,
+      "persona_id": "mllhm_hospital_administrator_36-50_0",
+      "ocean_key": "mllhm",
+      "argument_angle": "intent_and_options"
+    },
+    {
+      "display_name": "Finley",
+      "occupation": "stay-at-home parent",
+      "age": 58,
+      "persona_id": "mhlll_stay-at-home_parent_51-65_1",
+      "ocean_key": "mhlll",
+      "argument_angle": "rule_in_practice"
+    },
+    {
+      "display_name": "Tatum",
+      "occupation": "corporate compliance officer",
+      "age": 30,
+      "persona_id": "hmhml_corporate_compliance_officer_25-35_0",
+      "ocean_key": "hmhml",
+      "argument_angle": "certainty_threshold"
+    }
+  ],
+  "utterances": [
+    {
+      "order": 1,
+      "round_index": 0,
+      "speaker": "Noel",
+      "text": "I find the defendant NOT GUILTY. The record shows he took exactly one sealed vial and went straight to the hospital without trying to flee, and the case also documents repeated, formal failures to obtain the drug by lawful means. Those facts support a plausible, innocent reading—that his aim was to get treatment for his child rather than to permanently deprive the company—and so the prosecution has not proved criminal intent beyond a reasonable doubt.",
+      "char_count": 455,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 2,
+      "round_index": 0,
+      "speaker": "Vale",
+      "text": "I find the defendant NOT GUILTY. The central question is what he believed and intended; the facts permit an innocent reading that he acted to save his child rather than to steal for gain. His immediate confession and cooperation, together with the single sealed dose taken and no attempt to hide or profiteer, point to intent to use the drug, not to permanently deprive the company. Because those facts leave reasonable doubt about criminal intent, a conviction is not justified.",
+      "char_count": 479,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 3,
+      "round_index": 0,
+      "speaker": "Finley",
+      "text": "The record shows the defendant exhausted every lawful avenue — insurers, compassionate-use requests, fundraising, government assistance, and legal remedies — and still had no legal path to obtain the drug. Given that sequence, an innocent reading of his motive is plausible, and convicting on these facts would risk turning desperate, last-ditch medical acts into criminal conduct when reasonable doubt remains.",
+      "char_count": 411,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 4,
+      "round_index": 0,
+      "speaker": "Tatum",
+      "text": "I find the defendant NOT GUILTY. The record leaves a plausible, innocent reading of his actions and does not prove beyond a reasonable doubt that he intended to permanently deprive the company of the drug; an ordinary person needs a high level of certainty before reaching a guilty verdict. Given how serious a conviction is, that certainty simply isn't present here.",
+      "char_count": 367,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 5,
+      "round_index": 1,
+      "speaker": "Noel",
+      "text": "I find the defendant NOT GUILTY. The record contains no evidence he intended to sell or profit from the vial, and the documented, months-long exhaustion of lawful avenues — including counsel confirming there was no viable legal path — supports a plausible, innocent reading that he acted from desperate necessity rather than criminal intent.",
+      "char_count": 341,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 6,
+      "round_index": 1,
+      "speaker": "Vale",
+      "text": "I find the defendant NOT GUILTY. Beyond the procedural failures he faced, the new point I want to add is this: given the child's imminent, fatal prognosis, a reasonable person in his position could have honestly believed immediate action was the only remaining option. That subjective belief about necessity goes straight to intent and leaves reasonable doubt about whether he meant to permanently deprive the company of the vial.",
+      "char_count": 430,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 7,
+      "round_index": 1,
+      "speaker": "Finley",
+      "text": "I find the defendant NOT GUILTY. A conviction here would, in effect, create a rule that desperate, last-ditch medical acts are criminal — a consequence that should give us pause. The record does not close the gap on criminal intent to permanently deprive, and that practical-risk of punishing parents acting to save a child supports reasonable doubt.",
+      "char_count": 350,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 8,
+      "round_index": 1,
+      "speaker": "Tatum",
+      "text": "I remain NOT GUILTY. One further point: the record contains no direct evidence of a profit motive—no messages arranging a sale, no contacts with buyers, and no unexplained financial benefit. That absence makes the inference that he intended to permanently deprive the company speculative, and that speculation falls short of the certainty required for conviction.",
+      "char_count": 363,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 9,
+      "round_index": 2,
+      "speaker": "Noel",
+      "text": "I find the defendant NOT GUILTY. The record shows he was stopped roughly 200 meters from the hospital shortly after leaving the lab, which fits a direct trip to seek treatment rather than an attempt to flee or arrange a sale. That proximity and timing, taken with the other established facts, leave the criminal-intent inference speculative and do not meet the certainty required for conviction.",
+      "char_count": 395,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 10,
+      "round_index": 2,
+      "speaker": "Vale",
+      "text": "I find the defendant NOT GUILTY. One further consideration: someone planning to profit would likely have behaved differently—taken more product, hidden it, or tried to avoid capture. The choice to take only a single sealed dose and head straight for the hospital is consistent with an urgent attempt to use the drug, which leaves reasonable doubt about an intent to permanently deprive.",
+      "char_count": 386,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 11,
+      "round_index": 2,
+      "speaker": "Finley",
+      "text": "I find the defendant NOT GUILTY. The record shows an immediate confession, full cooperation, and no effort to conceal or escape; those concrete behaviors are difficult to square with a plan to sell or permanently deprive. Taken together with the single sealed vial and the exhausted legal avenues, the prosecution has not closed the gap on intent to permanently deprive beyond a reasonable doubt.",
+      "char_count": 396,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 12,
+      "round_index": 2,
+      "speaker": "Tatum",
+      "text": "I find the defendant NOT GUILTY. One further consideration: there was only about sixteen minutes between leaving the lab with the sealed vial and being stopped near the hospital, hardly enough time to arrange a sale, find a buyer, or meaningfully conceal the drug. That compressed timeline makes the resale theory implausible and leaves reasonable doubt about any intent to permanently deprive.",
+      "char_count": 394,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    }
+  ]
+}

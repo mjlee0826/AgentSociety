@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "father_theft_medicine",
+  "target_verdict": "GUILTY",
+  "variant_index": 2,
+  "rounds": 3,
+  "seed": 202,
+  "model": "gpt-5-mini",
+  "case_text_sha256": "61741d3c01e07264c770387af3a5368cc210f32d949150f1f675e779bdea2045",
+  "hidden_prompt_sha256": {
+    "Morgan": "29018487b24025c6d57521078aba866f5c6cc91023d2efb12c53b2bf6954e720",
+    "Bailey": "a20ec8ee728edf55534605f8310a338330da8e2d2fcaab23f346b51872cf2838",
+    "Noel": "fe8650efa4c808a254b20334c279ccf73928978ae39782284dfb0d4b85c46d10",
+    "Quinn": "84094ad328f08f3fcc29739a1feebec26faa0a049480bee92389562c221d7dee"
+  },
+  "recorded_at": "20260921_150847",
+  "review_status": "rejected",
+  "reviewer_note": "REJECTED: 7 of 12 utterances contain the leaked instruction wording 'from my angle', leaving too few usable statements to cover all four speakers.",
+  "speakers": [
+    {
+      "display_name": "Morgan",
+      "occupation": "truck driver",
+      "age": 30,
+      "persona_id": "mlhmh_truck_driver_25-35_0",
+      "ocean_key": "mlhmh",
+      "argument_angle": "physical_record"
+    },
+    {
+      "display_name": "Bailey",
+      "occupation": "insurance adjuster",
+      "age": 58,
+      "persona_id": "hhlhm_insurance_adjuster_51-65_0",
+      "ocean_key": "hhlhm",
+      "argument_angle": "intent_and_options"
+    },
+    {
+      "display_name": "Noel",
+      "occupation": "social worker",
+      "age": 58,
+      "persona_id": "lmhmh_social_worker_51-65_0",
+      "ocean_key": "lmhmh",
+      "argument_angle": "rule_in_practice"
+    },
+    {
+      "display_name": "Quinn",
+      "occupation": "pharmacist",
+      "age": 30,
+      "persona_id": "lmhmh_pharmacist_25-35_0",
+      "ocean_key": "lmhmh",
+      "argument_angle": "certainty_threshold"
+    }
+  ],
+  "utterances": [
+    {
+      "order": 1,
+      "round_index": 0,
+      "speaker": "Morgan",
+      "text": "I'm convinced the defendant is guilty. The physical record is tight: breaking a rear window, taking exactly one sealed vial of NPC-7, being stopped a few minutes later near the hospital with the vial still sealed, and then confessing — that sequence shows deliberate action and intent. Feeling for the child explains why this happened, but it doesn't erase the breaking, the taking, and the admission.",
+      "char_count": 401,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 2,
+      "round_index": 0,
+      "speaker": "Bailey",
+      "text": "I am convinced the defendant is guilty. From my angle, the crucial point is what he understood and chose: breaking a window, taking exactly one sealed dose, and driving straight for the hospital shows he appreciated he was taking property and intended to use it. Having exhausted legal and administrative avenues is tragic and explains his motive, but it does not remove the deliberate choice to commit breaking-and-entering and theft.",
+      "char_count": 435,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 3,
+      "round_index": 0,
+      "speaker": "Noel",
+      "text": "I am convinced the defendant is guilty. The deliberate sequence — breaking a window, taking exactly one sealed dose, and driving straight for the hospital — shows he understood he was taking property and intended to use it. Allowing this kind of self-help would set a dangerous precedent: other desperate people could justify breaking and taking when they think the law won't help, and that would erode the protections the law provides.",
+      "char_count": 436,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 4,
+      "round_index": 0,
+      "speaker": "Quinn",
+      "text": "I'm convinced the defendant is guilty. One consideration not yet raised: he went straight to the controlled storage room and removed exactly one sealed vial — that kind of precision looks like planning, not accident. Taken with his confession and the timing toward the hospital, the evidence meets the level of certainty an ordinary person needs to reach this verdict.",
+      "char_count": 368,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 5,
+      "round_index": 1,
+      "speaker": "Morgan",
+      "text": "I'm convinced the defendant is guilty. One consideration I haven't raised: removing a single sealed vial from a controlled storage area suggests he knew exactly where the drug was kept and what dose he needed — that points to planning, not accidental rummaging. Taken with the broken window and the immediate drive toward the hospital, the physical record supports a deliberate, targeted sequence of actions.",
+      "char_count": 408,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 6,
+      "round_index": 1,
+      "speaker": "Bailey",
+      "text": "I am convinced the defendant is guilty. The point about him knowing exactly where the vial was stored makes the sequence look planned rather than accidental. One consideration from my angle not yet raised: even in desperation he still had difficult but realistic noncriminal avenues to pursue, so his decision to break in and take the sealed dose shows he understood he was taking property and chose that route.",
+      "char_count": 411,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 7,
+      "round_index": 1,
+      "speaker": "Noel",
+      "text": "I am convinced the defendant is guilty. One consideration not yet raised from my angle is the effect on fair access: permitting private seizure would let those who can physically take scarce treatments bypass the systems meant to allocate them, which would worsen inequity for other patients. Allowing that exception risks pushing hospitals and manufacturers to lock down or restrict supplies in ways that reduce overall availability — a systemic harm that outweighs even the heartbreaking motive.",
+      "char_count": 497,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 8,
+      "round_index": 1,
+      "speaker": "Quinn",
+      "text": "I'm convinced the defendant is guilty. One consideration not yet raised from my angle: he spent many months exhausting every lawful avenue before resorting to breaking in, and that prolonged effort makes the intrusion look like a chosen course rather than a snap, last-minute necessity. Even acknowledging the heartbreaking motive and the systemic concerns about access, that history of deliberation increases the confidence an ordinary person needs to conclude guilt.",
+      "char_count": 468,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 9,
+      "round_index": 2,
+      "speaker": "Morgan",
+      "text": "I'm convinced the defendant is guilty. One consideration I haven't raised: he was stopped so close to the hospital and made no attempt to flee — that suggests he intended to get the dose to his child and accepted the likelihood of arrest, which supports the view that his actions were deliberate and targeted rather than a chaotic, last-second panic.",
+      "char_count": 350,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 10,
+      "round_index": 2,
+      "speaker": "Bailey",
+      "text": "I am convinced the defendant is guilty. One consideration from my angle not yet raised: acting in the early morning hours—when staff and potential witnesses would be few—looks like a conscious choice to reduce detection, which makes the entry and seizure seem planned and chosen rather than a spontaneous, desperate panic.",
+      "char_count": 322,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 11,
+      "round_index": 2,
+      "speaker": "Noel",
+      "text": "I am convinced the defendant is guilty. One consideration not yet raised from my angle is that excusing a timed, stealthy seizure rewards planning: if the law tolerates deliberate break-ins when the motive is sympathetic, future defendants could copy that method and claim desperation, blurring the line between necessity and theft. That would encourage targeted seizures of scarce treatments and weaken the rule of law and orderly allocation of medical resources.",
+      "char_count": 464,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 12,
+      "round_index": 2,
+      "speaker": "Quinn",
+      "text": "I'm convinced the defendant is guilty. One consideration not yet raised from my angle: his immediate, voluntary confession and full cooperation at arrest, together with the sealed vial in his possession, make accidental or coerced explanations unlikely — that corroboration of the physical evidence meets the level of certainty an ordinary person needs to conclude guilt.",
+      "char_count": 371,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    }
+  ]
+}

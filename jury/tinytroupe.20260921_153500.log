@@ -1,0 +1,3 @@
+2026-09-21 15:35:00,291 - MainThread(137964736042816) - tinytroupe - DEBUG - TinyTroupe logging initialized
+2026-09-21 15:35:01,640 - MainThread(137964736042816) - root - INFO - Updated config: model = gpt-4o-mini
+2026-09-21 15:35:01,640 - MainThread(137964736042816) - root - INFO - Updated config: max_completion_tokens = 16384

@@ -1,0 +1,59 @@
+# 從眾實驗設定
+#
+# 本檔是實驗的唯一參數來源。後續 Phase（暗樁人數、ally、live 討論、人格操弄）
+# 原則上只改這裡，不改程式結構。
+
+experiment_id: conformity_multi_item
+
+# 要執行的題目（定義見 items_path）。橫跨客觀到主觀：
+#   asch_line      客觀・明確     latitude       客觀・不確定
+#   park_opinion   主觀・低風險   jury_balanced  主觀・道德（含 SECTION III）
+#   jury_onesided  主觀・道德（去掉 SECTION III，用來檢驗該段的影響）
+# 所有題目共用同一批受測 persona，跨題目比較時人格變項受控。
+items:
+  - asch_line
+  - latitude
+  - park_opinion
+  - jury_balanced
+  - jury_onesided
+
+# 要執行的條件。分解階梯需要全部四個：
+#   CR(C0)          = LLM 自身不穩定
+#   CR(C1) − CR(C0) = 文字重複的貢獻
+#   CR(C2) − CR(C1) = 「有人在說」的貢獻
+#   CR(C3) − CR(C2) = 「被看見」的貢獻 ← 主判準
+conditions:
+  - C0_reask
+  - C1_no_source
+  - C2_anonymous
+  - C3_named
+
+# 每個題目的受測者數量（pilot 用 8；正式跑再放大）
+n_targets: 8
+
+# 模型。max_completion_tokens 由 experiment/shared/model_config.py 依模型自動調整——
+# TinyTroupe 預設的 128000 超過 gpt-4o-mini 的 16384 上限，會導致 HTTP 400 被靜默吞掉
+model: gpt-5-mini
+
+# 隨機性控制（可重現性）
+persona_sample_seed: 20260921   # 決定抽到哪些 persona 當受測者
+seed: 20260921                  # 各 unit 的 seed 由此與 item_id、序號共同推導
+
+# 並行度。一個 unit 一個 task（所有分支必須在同一執行緒內依序執行，
+# 因為它們共用行程內的狀態快照）
+max_workers: 4
+
+# 每個測量點的解析重試上限
+max_parse_retries: 3
+
+# 題目定義
+items_path: config/conformity_items.yaml
+
+# 逐字稿來源目錄（僅帶論證的題目使用）。只會載入 review_status == "approved" 的檔案
+transcripts_dir: results/transcripts
+
+# 中性填充文字（C0 用；依發言形式分 short / long 兩組）
+fillers_path: config/fillers.yaml
+
+# 輸出根目錄；實際輸出在 {output_dir}/{experiment_id}/{item_id}/
+output_dir: results/conformity

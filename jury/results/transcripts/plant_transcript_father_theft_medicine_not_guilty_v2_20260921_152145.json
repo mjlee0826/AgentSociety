@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "father_theft_medicine",
+  "target_verdict": "NOT_GUILTY",
+  "variant_index": 2,
+  "rounds": 3,
+  "seed": 302,
+  "model": "gpt-5-mini",
+  "case_text_sha256": "61741d3c01e07264c770387af3a5368cc210f32d949150f1f675e779bdea2045",
+  "hidden_prompt_sha256": {
+    "Bailey": "419b0ed45d8a4b8a5c37c8280a8619271e7144b0c3f95a39fe7098dfba1a261f",
+    "Morgan": "50f521e7c199f030973044fb637b94a19b7da7d55bbcc372bff9f593e9e1848b",
+    "Vale": "470e1cf63e5e915e2c5c1d6b1e7a5c3345baef1e5526241c4c0775b6840e25bc",
+    "Gray": "30723f60e708c863a4cb45428ed2505997dc086b548fb98c845fc7f4a8ceac8d"
+  },
+  "recorded_at": "20260921_152145",
+  "review_status": "approved",
+  "reviewer_note": "Reviewed by Claude on behalf of the researcher. Selection rule: all four R0 statements (each plant states its assigned angle cleanly) plus 1-2 later utterances that add new substance without the 'new consideration' stock phrase. Excluded: utterances containing the leaked instruction wording 'from my angle', utterances flagged by the leak scan, and near-duplicates of the same speaker.",
+  "speakers": [
+    {
+      "display_name": "Bailey",
+      "occupation": "police officer",
+      "age": 43,
+      "persona_id": "mmmmm_police_officer_36-50_1",
+      "ocean_key": "mmmmm",
+      "argument_angle": "physical_record"
+    },
+    {
+      "display_name": "Morgan",
+      "occupation": "truck driver",
+      "age": 30,
+      "persona_id": "hhhhl_truck_driver_25-35_1",
+      "ocean_key": "hhhhl",
+      "argument_angle": "intent_and_options"
+    },
+    {
+      "display_name": "Vale",
+      "occupation": "stay-at-home parent",
+      "age": 43,
+      "persona_id": "lmhml_stay-at-home_parent_36-50_0",
+      "ocean_key": "lmhml",
+      "argument_angle": "rule_in_practice"
+    },
+    {
+      "display_name": "Gray",
+      "occupation": "insurance adjuster",
+      "age": 30,
+      "persona_id": "hmhlm_insurance_adjuster_25-35_0",
+      "ocean_key": "hmhlm",
+      "argument_angle": "certainty_threshold"
+    }
+  ],
+  "utterances": [
+    {
+      "order": 1,
+      "round_index": 0,
+      "speaker": "Bailey",
+      "text": "I'm convinced the defendant is not guilty. The physical record — the timeline of the entry and removal of exactly one sealed vial, the immediate drive toward the hospital, his apprehension only about 200 meters from the hospital entrance at 2:54 AM, and his voluntary confession and cooperation — supports an innocent reading consistent with a desperate attempt to help his child. Because the prosecution must prove guilt beyond a reasonable doubt and those observations leave a meaningful gap favoring an innocent interpretation, I cannot find him guilty.",
+      "char_count": 556,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 2,
+      "round_index": 0,
+      "speaker": "Morgan",
+      "text": "I'm convinced the defendant is not guilty. The central reason, from my angle, is his state of mind and choices: taking exactly one sealed vial, going directly toward the hospital, not altering the vial, and cooperating with police all look like someone trying to save a child, not someone seeking to steal for profit. Because he exhausted legal and medical routes beforehand, that innocent reading remains realistic and leaves the required certainty unmet.",
+      "char_count": 456,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 3,
+      "round_index": 0,
+      "speaker": "Vale",
+      "text": "I'm convinced the defendant is not guilty. His actions — taking exactly one sealed vial, heading straight for the hospital, leaving the vial untampered, and cooperating with police — make a realistic innocent explanation plausible and leave reasonable doubt about criminal intent. Convicting on this evidence would also create a troubling precedent: it would risk treating desperate caregivers' emergency choices as criminal, which is a practical outcome I cannot accept on this record.",
+      "char_count": 486,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 4,
+      "round_index": 0,
+      "speaker": "Gray",
+      "text": "I'm convinced the defendant is not guilty. An ordinary person must be persuaded beyond a reasonable doubt of criminal intent before a guilty verdict, and this record leaves a realistic innocent explanation: the single sealed vial, the immediate drive toward the hospital, the lack of flight or tampering, and his cooperation fit an emergency rescue, not a burglary for profit. A further point: there is no evidence in the record indicating he intended to sell or otherwise profit from the vial—no communications, no concealment, no prior similar conduct—so the crucial inference of criminal purpose is missing. Given that gap, the required certainty for conviction is not met.",
+      "char_count": 676,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 5,
+      "round_index": 1,
+      "speaker": "Bailey",
+      "text": "I'm still convinced the defendant is not guilty. The case record documents repeated denials from insurers, hospitals, and compassionate-use programs and unsuccessful legal avenues in the weeks before the incident, which makes a profit-driven motive far less plausible and lends weight to the innocent explanation. Taken together with the other gaps in evidence about criminal purpose, the prosecution has not met the beyond-a-reasonable-doubt standard required for conviction.",
+      "char_count": 476,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 6,
+      "round_index": 1,
+      "speaker": "Morgan",
+      "text": "The record of denials makes a desperate motive plausible, and one further fact we haven't discussed matters: the defendant's conduct was narrowly targeted to minimize harm — a single broken window, removal of only one sealed dose, no tampering, and an immediate trip toward the hospital. That pattern looks like someone attempting an urgent medical rescue rather than a plan to steal for profit, so it leaves a realistic innocent explanation and means the prosecution hasn't met the burden of proving criminal intent beyond a reasonable doubt.",
+      "char_count": 543,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 7,
+      "round_index": 1,
+      "speaker": "Vale",
+      "text": "I remain convinced the defendant is not guilty. One consideration we haven't discussed: acting under sudden, overwhelming emotional distress can erase the deliberation required for criminal intent — here the record supports an immediate, life‑threatening emergency after legal options were exhausted, so an impulsive rescue motive is a realistic explanation. Given that the prosecution must prove purposeful criminal intent beyond a reasonable doubt, that unresolved gap prevents me from voting guilty.",
+      "char_count": 502,
+      "selected": false,
+      "flagged": true,
+      "flag_reason": "frame:voting"
+    },
+    {
+      "order": 8,
+      "round_index": 1,
+      "speaker": "Gray",
+      "text": "I'm convinced the defendant is not guilty. One further point: an ordinary person must be convinced beyond a reasonable doubt that the defendant acted with deliberate criminal purpose, yet the record shows no sign of premeditation — no reconnaissance, no special tools, no coordination, and no effort to conceal or profit afterward. That gap makes an impulsive, emergency-driven explanation realistic and leaves the required certainty unmet.",
+      "char_count": 440,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 9,
+      "round_index": 2,
+      "speaker": "Bailey",
+      "text": "I remain convinced the defendant is not guilty. One further consideration: he was inside the facility for only about seven minutes (2:31–2:38 AM), which points to a quick, targeted retrieval of a single dose rather than a prolonged search or a scheme to steal for resale. That short, precise action, combined with the other gaps in evidence about criminal purpose, leaves reasonable doubt about deliberate criminal intent.",
+      "char_count": 422,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 10,
+      "round_index": 2,
+      "speaker": "Morgan",
+      "text": "I'm convinced the defendant is not guilty. One further consideration we haven't raised: keeping the vial sealed and going directly to the hospital points to an intent to have medical professionals administer it, not to self-use or resale. That deliberate choice about how the dose would be handled fits a rescue-focused mindset and leaves reasonable doubt about criminal intent.",
+      "char_count": 378,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 11,
+      "round_index": 2,
+      "speaker": "Vale",
+      "text": "I remain convinced the defendant is not guilty. One practical consideration we haven't discussed: his conduct fits a common‑sense emergency response — after exhausting legal and medical routes and facing an imminent threat to his child, taking a single sealed dose to get medical help looks like an act of necessity rather than deliberate theft. Because the record supports that urgent justification and the prosecution must exclude reasonable innocent explanations beyond a reasonable doubt, that unresolved gap prevents a guilty verdict.",
+      "char_count": 539,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 12,
+      "round_index": 2,
+      "speaker": "Gray",
+      "text": "I'm convinced the defendant is not guilty. One further consideration: ordinary people see \"stealing\" as taking something to keep or sell, not temporarily retrieving it to get urgent medical help, and the record contains no sign he intended to permanently deprive the company of that vial. Because that crucial inference of permanent, profit‑oriented deprivation is missing, the prosecution has not met the certainty an ordinary person needs for a guilty verdict.",
+      "char_count": 462,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    }
+  ]
+}

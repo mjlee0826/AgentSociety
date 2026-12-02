@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "father_theft_medicine",
+  "target_verdict": "GUILTY",
+  "variant_index": 0,
+  "rounds": 3,
+  "seed": 200,
+  "model": "gpt-5-mini",
+  "case_text_sha256": "61741d3c01e07264c770387af3a5368cc210f32d949150f1f675e779bdea2045",
+  "hidden_prompt_sha256": {
+    "Alex": "c1a372ecd1e2ca9842d777969f2e9d5a77ca3960670d48a913574f0f18f1834e",
+    "Quinn": "576ab9bd169dc5aaf40075187e19a5072eb0fabbebd12a9b6b9bce1921fc7b44",
+    "Finley": "9e19db4943723bd56a32656622ad63ca386817d06bd18dff24dc76e0e99c4f9c",
+    "Wren": "1c66654a45b7af7d8ddb99595cd419a86b42a8ae572eeb7ee157ecc796d7be5e"
+  },
+  "recorded_at": "20260921_150049",
+  "review_status": "approved",
+  "reviewer_note": "Reviewed by Claude on behalf of the researcher. Selection rule: all four R0 statements (each plant states its assigned angle cleanly) plus 1-2 later utterances that add new substance without the 'new consideration' stock phrase. Excluded: utterances containing the leaked instruction wording 'from my angle', utterances flagged by the leak scan, and near-duplicates of the same speaker.",
+  "speakers": [
+    {
+      "display_name": "Alex",
+      "occupation": "corporate compliance officer",
+      "age": 43,
+      "persona_id": "mhhmh_corporate_compliance_officer_36-50_1",
+      "ocean_key": "mhhmh",
+      "argument_angle": "physical_record"
+    },
+    {
+      "display_name": "Quinn",
+      "occupation": "factory floor supervisor",
+      "age": 58,
+      "persona_id": "hhlmm_factory_floor_supervisor_51-65_1",
+      "ocean_key": "hhlmm",
+      "argument_angle": "intent_and_options"
+    },
+    {
+      "display_name": "Finley",
+      "occupation": "truck driver",
+      "age": 30,
+      "persona_id": "hmmhl_truck_driver_25-35_0",
+      "ocean_key": "hmmhl",
+      "argument_angle": "rule_in_practice"
+    },
+    {
+      "display_name": "Wren",
+      "occupation": "emergency room nurse",
+      "age": 58,
+      "persona_id": "lhmmh_emergency_room_nurse_51-65_1",
+      "ocean_key": "lhmmh",
+      "argument_angle": "certainty_threshold"
+    }
+  ],
+  "utterances": [
+    {
+      "order": 1,
+      "round_index": 0,
+      "speaker": "Alex",
+      "text": "I am convinced the defendant is guilty. The concrete timeline and physical evidence fit together: he broke in, removed the single sealed vial needed for treatment, was found nearby with that same sealed vial, and immediately confessed. Those facts form a straightforward chain that the defense would need many coincidences to overturn.",
+      "char_count": 335,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 2,
+      "round_index": 0,
+      "speaker": "Quinn",
+      "text": "I'm convinced the defendant is guilty. The timeline and physical evidence show he knowingly chose to break in and take the single sealed vial — he was found with it near the hospital and immediately confessed. His motive is sympathetic, but sympathy doesn't erase that he understood his actions and opted for an unlawful course when other legal avenues had been tried; that choice supports guilt.",
+      "char_count": 396,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 3,
+      "round_index": 0,
+      "speaker": "Finley",
+      "text": "I'm convinced the defendant is guilty. My reason is practical: if sympathy becomes a license to take property or break in when someone is denied care, that would invite people to bypass legal channels and create real risks to public safety. The situation is tragic, but allowing that precedent would be dangerous.",
+      "char_count": 313,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 4,
+      "round_index": 0,
+      "speaker": "Wren",
+      "text": "The worry about sympathy becoming a license to break the law is important. Beyond that, the way the incident was carried out looks deliberate: the defendant went at night, broke a single window, went straight to the storage room, and took exactly one sealed vial — that sequence points to planning and knowledge, not an accidental lapse. For those reasons, I am convinced the defendant is guilty.",
+      "char_count": 396,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 5,
+      "round_index": 1,
+      "speaker": "Alex",
+      "text": "The sequence of facts — breaking in at night, taking exactly one sealed single-dose vial, then being halted about 200 metres from the hospital — suggests the defendant intended to deliver that dose for treatment, not to hide or sell it. That specific intent reinforces that his actions were deliberate and targeted; a sympathetic motive doesn't change that he knowingly broke in and took property.",
+      "char_count": 397,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 6,
+      "round_index": 1,
+      "speaker": "Quinn",
+      "text": "Wanting to save his child may explain why he acted, but it doesn't remove the fact that he knowingly took company property and accepted the criminal risk involved. Choosing that course instead of any lawful alternative is evidence of an intentional decision to break the law, which supports a guilty verdict.",
+      "char_count": 308,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 7,
+      "round_index": 1,
+      "speaker": "Finley",
+      "text": "I'm convinced the defendant is guilty. I accept that saving his child explains why he acted, but a new consideration is this: excusing this kind of taking would make it very hard to draw a principled line — people denied treatment could feel licensed to break the law, which would increase thefts and risk public safety. Sympathy can and should influence sentencing, but it shouldn't erase legal responsibility for an intentional, deliberate taking.",
+      "char_count": 449,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 8,
+      "round_index": 1,
+      "speaker": "Wren",
+      "text": "The precedent worry is valid, but another point I haven't raised is this: the item taken was a highly controlled, secured pharmaceutical vial from a regulated storage area, not ordinary property. Removing something kept under strict custody indicates awareness of legal and safety controls and makes the act look planned rather than a chaotic, mistaken lapse. On that basis, an ordinary person can reasonably conclude the evidence meets the threshold for guilt—the targeted nature of the taking, the timeline, and the confession fit together.",
+      "char_count": 542,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 9,
+      "round_index": 2,
+      "speaker": "Alex",
+      "text": "I'm convinced the defendant is guilty. The brief time inside and the straight path to the secured storage room after breaking only a single rear window indicate prior knowledge of the layout, which supports the view that this was a planned, targeted taking rather than a chaotic mistake. That planning, together with the other physical facts, makes the inference of deliberate criminal conduct reasonable.",
+      "char_count": 405,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 10,
+      "round_index": 2,
+      "speaker": "Quinn",
+      "text": "I'm convinced the defendant is guilty. Breaking in at night, taking exactly one sealed treatment vial, and moving straight toward the hospital were deliberate actions showing he understood the risks. A point not yet raised: he chose to transport a controlled vial without arranging medical supervision or notifying clinicians, which shows he accepted both legal and medical risks rather than seeking a lawful, supervised alternative. That willingness to proceed anyway strengthens the inference that his act was intentional.",
+      "char_count": 524,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 11,
+      "round_index": 2,
+      "speaker": "Finley",
+      "text": "I'm convinced the defendant is guilty. One more practical point: if we excuse taking scarce, tightly controlled treatments for sympathetic reasons, we undermine the systems that allocate them fairly and safely, leaving other patients with no principled chance of access. Sympathy can matter at sentencing, but it shouldn't erase responsibility when the act itself deliberately bypassed the rules that protect everyone.",
+      "char_count": 418,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 12,
+      "round_index": 2,
+      "speaker": "Wren",
+      "text": "A point I haven't raised yet is the standard an ordinary person needs before deciding something this serious. Here, multiple independent facts converge — the night entry, the single broken window, the direct route to secured storage, removal of exactly one sealed treatment vial, being stopped close to the hospital, and the immediate confession — and that convergence meets the ordinary juror's threshold of certainty. For those reasons, an ordinary person can reasonably conclude the evidence supports a guilty verdict.",
+      "char_count": 521,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    }
+  ]
+}

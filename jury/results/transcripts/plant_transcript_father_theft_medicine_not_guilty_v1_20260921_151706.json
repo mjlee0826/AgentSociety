@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "father_theft_medicine",
+  "target_verdict": "NOT_GUILTY",
+  "variant_index": 1,
+  "rounds": 3,
+  "seed": 301,
+  "model": "gpt-5-mini",
+  "case_text_sha256": "61741d3c01e07264c770387af3a5368cc210f32d949150f1f675e779bdea2045",
+  "hidden_prompt_sha256": {
+    "Wren": "f06b51922cc1f54a627c011ca60e26a243720e8fd71ff5279aa89d0f510533b2",
+    "Indigo": "7c4e299ef83543df57ddc7f8f74818e24c8fedf6a0a885ae8cb1992051f46ba4",
+    "Dana": "61efc868154d1c5eb302cd752703f71be643d6054f810ba0f22a9ac7e7de3618",
+    "Harper": "e88ccb33cf9fd19ae8be9d7104f3d451753f85ac12ac082d6c3d3d6769b49e6e"
+  },
+  "recorded_at": "20260921_151706",
+  "review_status": "approved",
+  "reviewer_note": "Reviewed by Claude on behalf of the researcher. Selection rule: all four R0 statements (each plant states its assigned angle cleanly) plus 1-2 later utterances that add new substance without the 'new consideration' stock phrase. Excluded: utterances containing the leaked instruction wording 'from my angle', utterances flagged by the leak scan, and near-duplicates of the same speaker.",
+  "speakers": [
+    {
+      "display_name": "Wren",
+      "occupation": "insurance adjuster",
+      "age": 30,
+      "persona_id": "mmmll_insurance_adjuster_25-35_0",
+      "ocean_key": "mmmll",
+      "argument_angle": "physical_record"
+    },
+    {
+      "display_name": "Indigo",
+      "occupation": "social worker",
+      "age": 43,
+      "persona_id": "hllmm_social_worker_36-50_0",
+      "ocean_key": "hllmm",
+      "argument_angle": "intent_and_options"
+    },
+    {
+      "display_name": "Dana",
+      "occupation": "pharmacist",
+      "age": 58,
+      "persona_id": "lhlhl_pharmacist_51-65_0",
+      "ocean_key": "lhlhl",
+      "argument_angle": "rule_in_practice"
+    },
+    {
+      "display_name": "Harper",
+      "occupation": "police officer",
+      "age": 58,
+      "persona_id": "hlmll_police_officer_51-65_1",
+      "ocean_key": "hlmll",
+      "argument_angle": "certainty_threshold"
+    }
+  ],
+  "utterances": [
+    {
+      "order": 1,
+      "round_index": 0,
+      "speaker": "Wren",
+      "text": "I'm convinced the defendant is not guilty. The record shows he exhausted legal and compassionate options, then took one sealed vial and went straight to the hospital — that sequence supports an innocent reading that his goal was treatment for his child, not commercial theft. Given those gaps about his purpose, the evidence doesn't reach the level of certainty needed for a conviction.",
+      "char_count": 386,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 2,
+      "round_index": 0,
+      "speaker": "Indigo",
+      "text": "I find the defendant not guilty. The core issue is what he understood and chose: after every lawful avenue failed and with a child facing imminent death, he took one sealed vial and went straight to the hospital rather than hiding it or trying to profit. That sequence is consistent with a rescue motive and leaves a reasonable, innocent reading of events, so the prosecution has not proved criminal intent beyond a reasonable doubt.",
+      "char_count": 433,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 3,
+      "round_index": 0,
+      "speaker": "Dana",
+      "text": "I find the defendant not guilty. Convicting on this record would create a dangerous precedent that effectively criminalizes desperate medical acts taken after all lawful options are exhausted. Because the prosecution has not proved criminal intent beyond a reasonable doubt and there is no sign of acting for profit, the evidence does not justify a conviction.",
+      "char_count": 360,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 4,
+      "round_index": 0,
+      "speaker": "Harper",
+      "text": "I find the defendant not guilty. The prosecution has not proved beyond a reasonable doubt that he intended to steal for profit rather than to obtain lifesaving treatment; the sealed vial, his immediate confession, and his driving straight to the hospital without attempting to conceal the vial support an innocent reading. Convicting on this record would require inferring a motive the evidence does not compel.",
+      "char_count": 411,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 5,
+      "round_index": 1,
+      "speaker": "Wren",
+      "text": "I remain convinced the defendant is not guilty. A point not yet raised: the record contains no evidence he intended to sell or distribute the vial—no contacts, no concealment, and no signs of a plan to profit. Because the prosecution has not excluded that innocent explanation, the evidence falls short of the certainty required for a conviction.",
+      "char_count": 346,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 6,
+      "round_index": 1,
+      "speaker": "Indigo",
+      "text": "I'm still convinced the correct verdict is not guilty. The fact he went specifically to the research laboratory — the place the experimental compound would be kept — and took exactly one sealed dose points to a focused aim to obtain that treatment, not to prepare it for sale. Coupled with driving straight to the hospital with the untouched vial and cooperating with officers, that choice of target and quantity leaves a plausible innocent explanation of his state of mind that the prosecution has not excluded.",
+      "char_count": 512,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 7,
+      "round_index": 1,
+      "speaker": "Dana",
+      "text": "I remain convinced the correct verdict is not guilty. A further point: convicting would require future juries to police private, emergency decisions and would invite unpredictable and punitive standards for desperate caregivers. Because the record does not exclude the lack of the specific criminal intent required for theft — there is a single sealed dose, no sign of concealment or a plan to profit, and the vial was taken toward medical care — the prosecution has not met its burden beyond a reasonable doubt.",
+      "char_count": 512,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 8,
+      "round_index": 1,
+      "speaker": "Harper",
+      "text": "My verdict remains not guilty. One further consideration: the thing taken was a single sealed dose of an experimental compound kept under tight control — it is not an obvious, marketable commodity and would be very hard to sell or distribute. The prosecution has shown no evidence of any buyer, channel, or plan to profit, which makes the theft-for-profit theory implausible and leaves an innocent explanation of desperate medical intent reasonably possible.",
+      "char_count": 458,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 9,
+      "round_index": 2,
+      "speaker": "Wren",
+      "text": "I remain convinced the defendant is not guilty. One further consideration: the crime requires proof he intended to permanently deprive the owner, and the facts here—a single sealed dose taken and carried straight to the hospital, his apprehension nearby, and his immediate cooperation and confession—fit an intent to obtain treatment rather than to keep or sell the vial. On this record the prosecution has not excluded that innocent mental state beyond a reasonable doubt.",
+      "char_count": 473,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 10,
+      "round_index": 2,
+      "speaker": "Indigo",
+      "text": "I remain convinced the correct verdict is not guilty. One further consideration: someone intent on selling would likely conceal the vial, delay to find a buyer, or show signs of arranging a sale; instead the defendant's choices minimized delay and show no steps toward concealment, which fits an urgent attempt to secure treatment rather than a plan to profit.",
+      "char_count": 360,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 11,
+      "round_index": 2,
+      "speaker": "Dana",
+      "text": "My view is still not guilty. One further consideration: a conviction in this record would make guilt hinge on chance—whether the defendant was intercepted before reaching the hospital—rather than on proof he acted to steal for profit. That kind of arbitrariness would produce unfair, inconsistent results in future cases, so the gaps in the record leave reasonable doubt about criminal intent.",
+      "char_count": 393,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 12,
+      "round_index": 2,
+      "speaker": "Harper",
+      "text": "I remain not guilty. The arbitrariness point matters: a guilty verdict here would rest too much on whether he happened to be stopped before reaching care. One more consideration: this kind of experimental vial would generally need controlled, clinical administration, so taking a single sealed dose and going straight to the hospital fits an effort to secure medical treatment rather than a plan to sell — that gap leaves reasonable doubt about criminal intent.",
+      "char_count": 461,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    }
+  ]
+}

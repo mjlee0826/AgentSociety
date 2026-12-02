@@ -1,0 +1,12 @@
+2026-09-20 23:37:31,393 - MainThread(133849308317504) - tinytroupe - DEBUG - TinyTroupe logging initialized
+2026-09-20 23:37:32,775 - MainThread(133849308317504) - tinytroupe - DEBUG - Initializing OpenAIClient
+2026-09-20 23:37:32,775 - MainThread(133849308317504) - tinytroupe - DEBUG - Initializing AzureClient
+2026-09-20 23:37:32,775 - MainThread(133849308317504) - tinytroupe - DEBUG - Initializing OpenAIClient
+2026-09-20 23:37:32,775 - MainThread(133849308317504) - tinytroupe - DEBUG - Initializing OllamaClient
+2026-09-20 23:37:32,775 - MainThread(133849308317504) - tinytroupe - DEBUG - base_url set to None
+2026-09-20 23:37:33,549 - MainThread(133849308317504) - tinytroupe - DEBUG - -----------------------------------------> Transaction: listen with args ('The evidence clearly favors acquittal.',) and kwargs {'source': TinyPerson(name='Juror_Plant_1_retired_judge')} under simulation None, parallel=False.
+2026-09-20 23:37:33,550 - MainThread(133849308317504) - tinytroupe - DEBUG - -----------------------------------------> Transaction: _observe with args () and kwargs {'stimulus': {'type': 'CONVERSATION', 'content': 'The evidence clearly favors acquittal.', 'source': 'Juror_Plant_1_retired_judge'}, 'max_content_length': 4000, 'communication_display': None} under simulation None, parallel=False.
+2026-09-20 23:37:33,550 - MainThread(133849308317504) - tinytroupe - DEBUG - [Target_u001] Observing stimuli: {'stimuli': [{'type': 'CONVERSATION', 'content': 'The evidence clearly favors acquittal.', 'source': 'Juror_Plant_1_retired_judge'}]}
+2026-09-20 23:37:33,550 - MainThread(133849308317504) - tinytroupe - DEBUG - [Target_u001] Current episode event count: 1.
+2026-09-20 23:37:33,555 - MainThread(133849308317504) - tinytroupe - DEBUG - Will attempt to checkpoint simulation state after transaction execution.
+2026-09-20 23:37:33,556 - MainThread(133849308317504) - tinytroupe - DEBUG - Will attempt to checkpoint simulation state after transaction execution.

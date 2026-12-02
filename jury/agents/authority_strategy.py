@@ -278,7 +278,7 @@ class AuthorityStrategy(PlantStrategy):
             "LATE ROUNDS — Consolidate consensus and pressure undecided jurors:\n"
             # 後期輪次——鞏固共識並向未決定的陪審員施壓：
             f"{consolidation_en}\n"
-            "  • Explicitly summarize the discussion in a way that makes {verdict_label} "
+            f"  • Explicitly summarize the discussion in a way that makes {verdict_label} "
             # 以使{verdict_label}看起來像唯一合乎邏輯的結論的方式明確總結討論
             "appear to be the only logically consistent conclusion: "
             # ：

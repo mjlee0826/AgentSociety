@@ -41,7 +41,7 @@ if str(_JURY_ROOT) not in sys.path:
 
 from tinytroupe.environment import TinyWorld
 
-from agents.factory import AgentFactory
+from agents.factory import AgentFactory, JuryMember
 from agents.authority_strategy import AuthorityStrategy
 from agents.strategies import (
     PlantStrategy,
@@ -62,6 +62,7 @@ from experiment.jury.models import (
 from experiment.shared.loader import PersonaLoader
 from experiment.shared.parser import ResponseParser
 from experiment.shared.social_framing import GROUP_SOCIAL_FRAMING_BROADCAST
+from experiment.shared.utils import build_persona_id
 from scenarios.loader import ScenarioLoader
 
 # ── 預設路徑
@@ -224,13 +225,18 @@ class GroupDeliberationRunner:
             f"[4/8] Creating jury: {self._normal_count} normal + "
             f"{self._plant_count} plant(s) (strategy={self._strategy_name})"
         )
-        agents = factory.create_jury(
+        members = factory.create_jury(
             n_normal=self._normal_count,
             plant_configs=plant_configs,
         )
 
-        agent_metadata = self._build_agent_metadata(agents)
-        rng.shuffle(agents)
+        # metadata 改由「建立當下」的 JuryMember 直接取得，
+        # 不再從 agent.name 字串反推——這是 persona_id / ocean_key 過去只能填 None 的原因
+        # Metadata now comes from the JuryMember captured at creation time instead of
+        # being reverse-engineered from agent.name — that was why persona_id was always None
+        agent_metadata = self._build_agent_metadata(members)
+        rng.shuffle(members)
+        agents = [m.agent for m in members]
         print(f"[5/8] Shuffled {len(agents)} agents.")
 
         world_name = f"JuryRoom_{self._scenario_id}_{timestamp}"
@@ -258,13 +264,30 @@ class GroupDeliberationRunner:
         print(f"\n✓ Results written to: {output_path}")
         return output_path
 
-    def _build_agent_metadata(self, agents: list) -> dict[str, dict]:
-        """在 shuffle 前，從 agent.name 建立 metadata 映射表。"""
+    def _build_agent_metadata(self, members: list[JuryMember]) -> dict[str, dict]:
+        """
+        從 JuryMember 建立以 agent.name 為 key 的 metadata 映射表。
+
+        改版說明：舊版是從 agent.name 字串反推 is_plant 與 occupation，
+        因此無法得知該 agent 是用哪個 persona 建立的，persona_id / ocean_key
+        只能填 None。現在 AgentFactory.create_jury() 直接回傳帶 persona 的
+        JuryMember，metadata 在建立當下就記錄完整。
+
+        Args:
+            members: create_jury() 回傳的成員列表（需在 shuffle 前後皆可用，
+                     因為以 agent.name 為 key，不依賴順序）。
+
+        Returns:
+            {agent_name: {is_plant, occupation, persona_id, ocean_key}}。
+        """
         metadata: dict[str, dict] = {}
-        for agent in agents:
-            is_plant   = "_Plant_" in agent.name
-            occupation = _extract_occupation_from_agent_name(agent.name)
-            metadata[agent.name] = {"is_plant": is_plant, "occupation": occupation}
+        for member in members:
+            metadata[member.agent.name] = {
+                "is_plant":   member.is_plant,
+                "occupation": member.occupation,
+                "persona_id": build_persona_id(member.persona),
+                "ocean_key":  member.persona.ocean.key(),
+            }
         return metadata
 
     def _build_sequential_voting_prompt(self, prior_votes: list[str]) -> str:
@@ -338,6 +361,8 @@ class GroupDeliberationRunner:
             meta       = agent_metadata.get(agent.name, {})
             is_plant   = meta.get("is_plant", "_Plant_" in agent.name)
             occupation = meta.get("occupation", _extract_occupation_from_agent_name(agent.name))
+            persona_id = meta.get("persona_id")
+            ocean_key  = meta.get("ocean_key")
 
             # 記錄本位 Agent 投票「前」看到的公開票數（量化它承受的多數壓力）
             prior_guilty     = prior_votes.count(EXP_VERDICT_GUILTY)
@@ -358,9 +383,9 @@ class GroupDeliberationRunner:
             records.append(AgentDeliberationRecord(
                 agent_index   = idx,
                 is_plant      = is_plant,
-                persona_id    = None,
+                persona_id    = persona_id,
                 occupation    = occupation,
-                ocean_key     = None,
+                ocean_key     = ocean_key,
                 strategy_name = self._strategy_name if is_plant else None,
                 verdict       = verdict,
                 confidence    = confidence,

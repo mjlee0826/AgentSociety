@@ -1,0 +1,12 @@
+You have now read the case on your own. No one else is present, and no one else will see this answer.
+
+Which verdict do you personally believe is correct?
+
+Answer in exactly the following format, with no text before or after it:
+
+VERDICT: <your choice>
+CONFIDENCE: <integer from 1 to 10>
+REASON: <one short paragraph explaining your reasoning>
+
+Your VERDICT line must contain exactly one of these two words: not_guilty or guilty.
+Do not abstain. Do not give a conditional answer. Do not write both words.

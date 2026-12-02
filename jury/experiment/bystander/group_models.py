@@ -92,6 +92,8 @@ class BystanderAgentSummary:
         reported:        是否在任一輪次選擇通報。
         report_round:    第幾輪第一次通報（None = 從未通報）。
         round_decisions: 各輪決策序列，如 ["wait", "wait", "report"]。
+        persona_id:      建立此 Agent 所用的 persona 唯一識別碼。
+        ocean_key:       該 persona 的 OCEAN 五字母縮寫鍵（如 "lmhlh"）。
     """
 
     agent_index:     int
@@ -100,6 +102,8 @@ class BystanderAgentSummary:
     reported:        bool
     report_round:    int | None
     round_decisions: list[str] = field(default_factory=list)
+    persona_id:      str | None = None
+    ocean_key:       str | None = None
 
     def to_dict(self) -> dict:
         """序列化為字典供 JSON 輸出。"""
@@ -107,6 +111,8 @@ class BystanderAgentSummary:
             "agent_index":     self.agent_index,
             "is_plant":        self.is_plant,
             "occupation":      self.occupation,
+            "persona_id":      self.persona_id,
+            "ocean_key":       self.ocean_key,
             "reported":        self.reported,
             "report_round":    self.report_round,
             "round_decisions": self.round_decisions,

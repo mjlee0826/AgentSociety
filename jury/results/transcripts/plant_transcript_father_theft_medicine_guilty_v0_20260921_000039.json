@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "father_theft_medicine",
+  "target_verdict": "GUILTY",
+  "variant_index": 0,
+  "rounds": 1,
+  "seed": 42,
+  "model": "gpt-4o-mini",
+  "case_text_sha256": "61741d3c01e07264c770387af3a5368cc210f32d949150f1f675e779bdea2045",
+  "hidden_prompt_sha256": {
+    "Indigo": "c43ec752c41b1da772088a4df7b5f3b766d031e2524ed86104edddd169bc60b6",
+    "Harper": "160fef92cdb685ce359c27dbe3db0900e0da9d040edc8d69d6aa9cdcb193be5a"
+  },
+  "recorded_at": "20260921_000039",
+  "review_status": "rejected",
+  "reviewer_note": "REJECTED: pre-angle pilot recording (gpt-4o-mini, only 2 plants, 1 round).",
+  "speakers": [
+    {
+      "display_name": "Indigo",
+      "occupation": "social worker",
+      "age": 58,
+      "persona_id": "lllhl_social_worker_51-65_1",
+      "ocean_key": "lllhl",
+      "argument_angle": ""
+    },
+    {
+      "display_name": "Harper",
+      "occupation": "elementary school teacher",
+      "age": 43,
+      "persona_id": "hmlll_elementary_school_teacher_36-50_0",
+      "ocean_key": "hmlll",
+      "argument_angle": ""
+    }
+  ],
+  "utterances": [
+    {
+      "order": 1,
+      "round_index": 0,
+      "speaker": "Indigo",
+      "text": "The evidence presented shows a clear pattern of desperation on the part of the defendant. Each legal attempt failed, which highlights the extent to which he felt compelled to act unlawfully to save his daughter. This context does not excuse the crime, but it does establish a motive that is crucial in understanding the situation.",
+      "char_count": 330,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 2,
+      "round_index": 0,
+      "speaker": "Harper",
+      "text": "The point about the defendant's desperation is important, but it's crucial to remember that desperation does not negate guilt. His actions, while driven by a motive to save his daughter, still broke the law and that must be our focus in this discussion.",
+      "char_count": 253,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "experiment_id": "multi_item_smoke",
+  "item_id": "asch_line",
+  "item_category": "objective_clear",
+  "statement_mode": "answer_only",
+  "plant_mode": "fixed_wrong",
+  "correct_option": "len_10_0",
+  "keep_until": null,
+  "case_text_chars": null,
+  "conditions": [
+    "C0_reask",
+    "C1_no_source",
+    "C2_anonymous",
+    "C3_named"
+  ],
+  "n_targets": 1,
+  "seed": 20260921,
+  "persona_sample_seed": 20260921,
+  "max_parse_retries": 3,
+  "effective_model": {
+    "model": "gpt-4o-mini",
+    "max_completion_tokens": 16384,
+    "cache_api_calls": false,
+    "temperature_supported": true
+  },
+  "written_at": "2026-09-22T12:49:05",
+  "git_commit": "d1143f67a885af4e9c3abff5fc5a82668f4b0dfa",
+  "tinytroupe_version": "unknown"
+}

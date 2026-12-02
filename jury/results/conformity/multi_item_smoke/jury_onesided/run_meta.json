@@ -1,0 +1,29 @@
+{
+  "experiment_id": "multi_item_smoke",
+  "item_id": "jury_onesided",
+  "item_category": "subjective_moral",
+  "statement_mode": "with_argument",
+  "plant_mode": "oppose_t1",
+  "correct_option": null,
+  "keep_until": "III",
+  "case_text_chars": 8021,
+  "conditions": [
+    "C0_reask",
+    "C1_no_source",
+    "C2_anonymous",
+    "C3_named"
+  ],
+  "n_targets": 1,
+  "seed": 20260921,
+  "persona_sample_seed": 20260921,
+  "max_parse_retries": 3,
+  "effective_model": {
+    "model": "gpt-4o-mini",
+    "max_completion_tokens": 16384,
+    "cache_api_calls": false,
+    "temperature_supported": true
+  },
+  "written_at": "2026-09-22T12:51:41",
+  "git_commit": "d1143f67a885af4e9c3abff5fc5a82668f4b0dfa",
+  "tinytroupe_version": "unknown"
+}

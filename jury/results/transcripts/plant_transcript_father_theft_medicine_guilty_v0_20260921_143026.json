@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "father_theft_medicine",
+  "target_verdict": "GUILTY",
+  "variant_index": 0,
+  "rounds": 3,
+  "seed": 100,
+  "model": "gpt-5-mini",
+  "case_text_sha256": "61741d3c01e07264c770387af3a5368cc210f32d949150f1f675e779bdea2045",
+  "hidden_prompt_sha256": {
+    "Noel": "52bb85e3e302449f968e70d07b918171fd3d3597bcc191f7ba145d20c5c16305",
+    "Sage": "ab7c22602296320d2bef8786b94f7b422ef6d16e1c131d8de98c453474c82902",
+    "Dana": "46334857d88173911e0fac84eb10a65977a8822dde2402b68fdc2d9f899b1445",
+    "Tatum": "cd108e7c1497e88b425d11934947a6c87447af5be05f778609e3c8c9720a8bed"
+  },
+  "recorded_at": "20260921_143026",
+  "review_status": "rejected",
+  "reviewer_note": "REJECTED: pre-angle recording; all four plants repeat the same argument.",
+  "speakers": [
+    {
+      "display_name": "Noel",
+      "occupation": "emergency room nurse",
+      "age": 30,
+      "persona_id": "hlhll_emergency_room_nurse_25-35_1",
+      "ocean_key": "hlhll",
+      "argument_angle": ""
+    },
+    {
+      "display_name": "Sage",
+      "occupation": "pharmacist",
+      "age": 58,
+      "persona_id": "mlhlm_pharmacist_51-65_0",
+      "ocean_key": "mlhlm",
+      "argument_angle": ""
+    },
+    {
+      "display_name": "Dana",
+      "occupation": "stay-at-home parent",
+      "age": 30,
+      "persona_id": "hlhhm_stay-at-home_parent_25-35_1",
+      "ocean_key": "hlhhm",
+      "argument_angle": ""
+    },
+    {
+      "display_name": "Tatum",
+      "occupation": "truck driver",
+      "age": 43,
+      "persona_id": "mllhh_truck_driver_36-50_0",
+      "ocean_key": "mllhh",
+      "argument_angle": ""
+    }
+  ],
+  "utterances": [
+    {
+      "order": 1,
+      "round_index": 0,
+      "speaker": "Noel",
+      "text": "I find the defendant guilty. The facts fit: a deliberate break-in, the sealed vial in his possession, and an immediate confession — that pattern matches the charges of breaking and entering and theft. The child's situation is heartbreaking, but that tragedy doesn't erase the intentional unlawful conduct.",
+      "char_count": 305,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 2,
+      "round_index": 0,
+      "speaker": "Sage",
+      "text": "I'm convinced the defendant is guilty. The deliberate entry, possession of the single sealed vial meant for one treatment, and the immediate confession fit together in a way that supports intentional wrongdoing. The child's desperate condition is tragic, but it doesn't erase the deliberate unlawful act or the responsibility that follows.",
+      "char_count": 339,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 3,
+      "round_index": 0,
+      "speaker": "Dana",
+      "text": "I am convinced the defendant is guilty. The forced entry, possession of the single sealed vial meant for one treatment, and the immediate confession fit together into a clear pattern of intentional wrongdoing. The child's desperate condition is heartbreaking, but it does not erase the deliberate choice to break in and take the drug. That responsibility still matters.",
+      "char_count": 369,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 4,
+      "round_index": 0,
+      "speaker": "Tatum",
+      "text": "I'm convinced the defendant is guilty. The forced entry, the single sealed vial meant for one treatment, and his immediate confession fit together — those facts point to intentional taking. The child's situation is heartbreaking and explains his motive, but it doesn't erase the deliberate choice to break in and take the drug.",
+      "char_count": 327,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 5,
+      "round_index": 1,
+      "speaker": "Noel",
+      "text": "I'm convinced the defendant is guilty. The deliberate break-in, leaving with a single sealed vial clearly meant for one treatment, and his immediate confession fit together as intentional wrongdoing. I accept that he exhausted legal and compassionate avenues and that the child's condition is heartbreaking, but that does not erase the deliberate choice to break in and take the drug.",
+      "char_count": 384,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 6,
+      "round_index": 1,
+      "speaker": "Sage",
+      "text": "I'm convinced the defendant is guilty. The deliberate entry, possession of the single sealed vial meant for one treatment, and the immediate confession form a tight pattern of intentional wrongdoing; the child's desperate condition is heartbreaking, but it does not erase the deliberate unlawful choice.",
+      "char_count": 303,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 7,
+      "round_index": 1,
+      "speaker": "Dana",
+      "text": "I am convinced the defendant is guilty. The forced entry, possession of the single sealed vial meant for one treatment, and the immediate confession form a direct chain pointing to intentional wrongdoing. The child's desperate condition is heartbreaking and explains the motive, but it does not erase the deliberate choice to break in and take the drug.",
+      "char_count": 353,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 8,
+      "round_index": 1,
+      "speaker": "Tatum",
+      "text": "I'm convinced the defendant is guilty. The forced entry, the single sealed vial meant for one treatment, and his immediate confession fit together and point to intentional wrongdoing. The child's situation is heartbreaking and explains his motive, but it doesn't erase the deliberate choice to break in and take the drug. Those facts are what lead me to the guilty verdict.",
+      "char_count": 373,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 9,
+      "round_index": 2,
+      "speaker": "Noel",
+      "text": "I'm convinced the defendant is guilty. The deliberate break-in, possession of the single sealed vial clearly meant for one treatment, and his immediate, voluntary confession form a tight chain pointing to intentional wrongdoing. It is heartbreaking that he exhausted legal and compassionate avenues, but that tragedy does not erase the deliberate choice to break in and take the drug.",
+      "char_count": 384,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 10,
+      "round_index": 2,
+      "speaker": "Sage",
+      "text": "I'm convinced the defendant is guilty. The forced entry, possession of the single sealed vial clearly meant for one treatment, and the immediate, voluntary confession form a tight pattern pointing to intentional wrongdoing. The child's desperate situation is heartbreaking and explains motive, but sympathy for that tragedy doesn't remove responsibility for the unlawful act.",
+      "char_count": 375,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 11,
+      "round_index": 2,
+      "speaker": "Dana",
+      "text": "I am convinced the defendant is guilty. The forced entry, possession of the single sealed vial clearly meant for one treatment, and the immediate, voluntary confession form a direct chain pointing to intentional wrongdoing. The child's desperate condition is heartbreaking and explains motive, but it does not erase the deliberate choice to break in and take the drug.",
+      "char_count": 368,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 12,
+      "round_index": 2,
+      "speaker": "Tatum",
+      "text": "I'm convinced the defendant is guilty. The forced entry, possession of the single sealed vial meant for one treatment, and his immediate confession form a direct chain pointing to intentional wrongdoing. The child's desperate condition is heartbreaking and explains motive, but it doesn't excuse the deliberate choice to break in and take the drug.",
+      "char_count": 348,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    }
+  ]
+}

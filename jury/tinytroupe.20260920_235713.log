@@ -1,0 +1,2 @@
+2026-09-20 23:57:13,940 - MainThread(132042249672512) - tinytroupe - DEBUG - TinyTroupe logging initialized
+2026-09-20 23:57:15,388 - MainThread(132042249672512) - root - INFO - Updated config: model = gpt-4o-mini

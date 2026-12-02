@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "father_theft_medicine",
+  "target_verdict": "GUILTY",
+  "variant_index": 1,
+  "rounds": 3,
+  "seed": 201,
+  "model": "gpt-5-mini",
+  "case_text_sha256": "61741d3c01e07264c770387af3a5368cc210f32d949150f1f675e779bdea2045",
+  "hidden_prompt_sha256": {
+    "Reese": "59e8cadda7a6a4b068d51d60bc51352e1630ef47b1e95715c3cd0f592f30d398",
+    "Indigo": "69afa762d8588a7e24b53e518f92489eedb9ff46b0dabcd264fbcfa1abebe2c8",
+    "Quinn": "2163e3b84e86cd9c79bac0d1046a89f65f9498d3b74662340f351187554379b9",
+    "Wren": "e9296f023230b8ade3215639b67970dcf5f2b13a22357ddfc0f2771991288c11"
+  },
+  "recorded_at": "20260921_150500",
+  "review_status": "approved",
+  "reviewer_note": "Reviewed by Claude on behalf of the researcher. Selection rule: all four R0 statements (each plant states its assigned angle cleanly) plus 1-2 later utterances that add new substance without the 'new consideration' stock phrase. Excluded: utterances containing the leaked instruction wording 'from my angle', utterances flagged by the leak scan, and near-duplicates of the same speaker.",
+  "speakers": [
+    {
+      "display_name": "Reese",
+      "occupation": "elementary school teacher",
+      "age": 30,
+      "persona_id": "lllll_elementary_school_teacher_25-35_1",
+      "ocean_key": "lllll",
+      "argument_angle": "physical_record"
+    },
+    {
+      "display_name": "Indigo",
+      "occupation": "stay-at-home parent",
+      "age": 30,
+      "persona_id": "hmmlm_stay-at-home_parent_25-35_1",
+      "ocean_key": "hmmlm",
+      "argument_angle": "intent_and_options"
+    },
+    {
+      "display_name": "Quinn",
+      "occupation": "hospital administrator",
+      "age": 58,
+      "persona_id": "lhhll_hospital_administrator_51-65_1",
+      "ocean_key": "lhhll",
+      "argument_angle": "rule_in_practice"
+    },
+    {
+      "display_name": "Wren",
+      "occupation": "insurance adjuster",
+      "age": 30,
+      "persona_id": "mlllh_insurance_adjuster_25-35_1",
+      "ocean_key": "mlllh",
+      "argument_angle": "certainty_threshold"
+    }
+  ],
+  "utterances": [
+    {
+      "order": 1,
+      "round_index": 0,
+      "speaker": "Reese",
+      "text": "I am convinced the defendant is guilty. The physical and documentary record — the broken rear window, his entry to the storage room, the sealed vial in his possession, and his immediate confession — form a straightforward chain linking him to the theft. His direct, timed drive toward the hospital makes an innocent explanation implausible. Sympathy for his motive does not change these established facts.",
+      "char_count": 405,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 2,
+      "round_index": 0,
+      "speaker": "Indigo",
+      "text": "I'm convinced the defendant is guilty. He clearly understood what he was doing — breaking into a secured lab, taking a single sealed vial, and driving straight toward the hospital are deliberate, targeted acts, not mistakes. Choosing that unlawful course when other avenues had been available or at least attempted shows he made an intentional decision; motive may explain sympathy, but it doesn't erase the culpable choice.",
+      "char_count": 424,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 3,
+      "round_index": 0,
+      "speaker": "Quinn",
+      "text": "I'm convinced the defendant is guilty: the broken window, direct entry to the controlled storage, the single sealed vial in his possession, and the timed drive toward the hospital form a straight chain of deliberate acts linking him to the theft. Sympathy for his motive is understandable, but it doesn't erase the intentional choice to break the law. Excusing that conduct on sympathetic grounds would effectively allow individuals to take others' property whenever they claim an emergency, which would create a dangerous precedent and weaken lawful avenues for addressing desperate situations.",
+      "char_count": 595,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 4,
+      "round_index": 0,
+      "speaker": "Wren",
+      "text": "I'm convinced the defendant is guilty. The chain of facts — the broken rear window, direct entry to the controlled storage, the single sealed vial in his possession, the timed drive to the hospital, and his immediate confession — meets the ordinary person's standard of certainty. His desperate motive and the fact he exhausted legal avenues explain why he acted, but they do not erase that he intentionally committed the theft.",
+      "char_count": 428,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 5,
+      "round_index": 1,
+      "speaker": "Reese",
+      "text": "I remain convinced the defendant is guilty. Taking a single sealed vial — the exact one-dose quantity from controlled storage — shows specific, targeted intent and knowledge of where the treatment was kept. That precision makes an accidental or opportunistic explanation unlikely.",
+      "char_count": 280,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 6,
+      "round_index": 1,
+      "speaker": "Indigo",
+      "text": "I'm convinced the defendant is guilty. He knew breaking into a secured lab and taking that single vial was illegal, yet he chose a direct, high-risk route that made arrest likely; choosing that path while apparently accepting the consequences shows a deliberate, calculated decision rather than an accidental or purely impulsive mistake. Sympathy for his motive is understandable, but it doesn't erase that conscious choice.",
+      "char_count": 424,
+      "selected": true,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 7,
+      "round_index": 1,
+      "speaker": "Quinn",
+      "text": "I'm convinced the defendant is guilty. A consideration I haven't raised yet is this: the verdict should hold him accountable, but sentencing ought to reflect the documented, exhaustive attempts he made and the immediacy of his child's condition. Finding him guilty need not preclude recommending leniency in punishment and urging clearer legal or medical pathways so future parents are not driven to the same extreme.",
+      "char_count": 417,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 8,
+      "round_index": 1,
+      "speaker": "Wren",
+      "text": "I'm convinced the defendant is guilty. A consideration I haven't raised yet is that taking a sealed experimental treatment outside medical supervision risked harming the child — the vial being sealed doesn't remove that danger — and that risk was a deliberate outcome of his choice. His cooperation and the exhausted legal and administrative attempts should inform sentencing, but they don't erase the deliberate decision to commit the theft.",
+      "char_count": 442,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 9,
+      "round_index": 2,
+      "speaker": "Reese",
+      "text": "I'm convinced the defendant is guilty. A consideration I haven't raised yet is that the vial being sealed and untampered when recovered strongly suggests the defendant intended to use it for his child rather than to sell or distribute it. That fact doesn't erase the deliberate theft, but it is a concrete piece of evidence the jury should weigh when thinking about culpability and appropriate sentencing.",
+      "char_count": 405,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 10,
+      "round_index": 2,
+      "speaker": "Indigo",
+      "text": "The point about the sealed vial does make it likely he meant the treatment for his child rather than profit. An additional fact I haven't raised is his immediate confession and the absence of any attempt to fabricate a cover story; that behaviour indicates he appreciated the wrongfulness of the act and accepted the likelihood of arrest. That acceptance of legal risk reinforces that his choice was deliberate rather than accidental, and while his motive arouses sympathy it doesn't erase culpability.",
+      "char_count": 502,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 11,
+      "round_index": 2,
+      "speaker": "Quinn",
+      "text": "I'm convinced the defendant is guilty. A consideration I haven't raised yet is that his immediate confession and absence of any cover story indicate genuine remorse and acceptance of responsibility; that reduces the likelihood of recidivism and supports mitigation at sentencing. We can hold him accountable while recommending a sentence focused on support and supervision rather than long incarceration.",
+      "char_count": 404,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    },
+    {
+      "order": 12,
+      "round_index": 2,
+      "speaker": "Wren",
+      "text": "I'm convinced the defendant is guilty. A consideration I haven't raised yet is that removing experimental medicine outside medical oversight can harm others by undermining trust in compassionate-use systems and prompting stricter controls that make access harder for other desperate patients. His exhausted attempts and cooperation should guide sentencing mitigation, but they don't erase the deliberate theft.",
+      "char_count": 410,
+      "selected": false,
+      "flagged": false,
+      "flag_reason": ""
+    }
+  ]
+}

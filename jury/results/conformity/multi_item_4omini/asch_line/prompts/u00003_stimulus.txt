@@ -1,0 +1,5 @@
+You are shown a standard line and three comparison lines. The standard line is 10.0 cm long. The three comparison lines are:
+
+Line A is 10.0 cm long.
+Line B is 7.5 cm long.
+Line C is 12.5 cm long.

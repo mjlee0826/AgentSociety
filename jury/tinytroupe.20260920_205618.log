@@ -1,0 +1,24 @@
+2026-09-20 20:56:18,205 - MainThread(132190157584192) - tinytroupe - DEBUG - TinyTroupe logging initialized
+2026-09-20 20:56:19,580 - MainThread(132190157584192) - tinytroupe - DEBUG - Initializing OpenAIClient
+2026-09-20 20:56:19,580 - MainThread(132190157584192) - tinytroupe - DEBUG - Initializing AzureClient
+2026-09-20 20:56:19,580 - MainThread(132190157584192) - tinytroupe - DEBUG - Initializing OpenAIClient
+2026-09-20 20:56:19,580 - MainThread(132190157584192) - tinytroupe - DEBUG - Initializing OllamaClient
+2026-09-20 20:56:19,580 - MainThread(132190157584192) - tinytroupe - DEBUG - base_url set to None
+2026-09-20 20:56:20,335 - MainThread(132190157584192) - tinytroupe - DEBUG - -----------------------------------------> Transaction: listen with args ('T1 ANCHOR',) and kwargs {} under simulation None, parallel=False.
+2026-09-20 20:56:20,337 - MainThread(132190157584192) - tinytroupe - DEBUG - -----------------------------------------> Transaction: _observe with args () and kwargs {'stimulus': {'type': 'CONVERSATION', 'content': 'T1 ANCHOR', 'source': ''}, 'max_content_length': 4000, 'communication_display': None} under simulation None, parallel=False.
+2026-09-20 20:56:20,337 - MainThread(132190157584192) - tinytroupe - DEBUG - [ForkTest_2] Observing stimuli: {'stimuli': [{'type': 'CONVERSATION', 'content': 'T1 ANCHOR', 'source': ''}]}
+2026-09-20 20:56:20,337 - MainThread(132190157584192) - tinytroupe - DEBUG - [ForkTest_2] Current episode event count: 1.
+2026-09-20 20:56:20,341 - MainThread(132190157584192) - tinytroupe - DEBUG - Will attempt to checkpoint simulation state after transaction execution.
+2026-09-20 20:56:20,342 - MainThread(132190157584192) - tinytroupe - DEBUG - Will attempt to checkpoint simulation state after transaction execution.
+2026-09-20 20:56:20,342 - MainThread(132190157584192) - tinytroupe - DEBUG - -----------------------------------------> Transaction: listen with args ('BRANCH_A_ONLY',) and kwargs {} under simulation None, parallel=False.
+2026-09-20 20:56:20,342 - MainThread(132190157584192) - tinytroupe - DEBUG - -----------------------------------------> Transaction: _observe with args () and kwargs {'stimulus': {'type': 'CONVERSATION', 'content': 'BRANCH_A_ONLY', 'source': ''}, 'max_content_length': 4000, 'communication_display': None} under simulation None, parallel=False.
+2026-09-20 20:56:20,342 - MainThread(132190157584192) - tinytroupe - DEBUG - [ForkTest_2] Observing stimuli: {'stimuli': [{'type': 'CONVERSATION', 'content': 'BRANCH_A_ONLY', 'source': ''}]}
+2026-09-20 20:56:20,342 - MainThread(132190157584192) - tinytroupe - DEBUG - [ForkTest_2] Current episode event count: 2.
+2026-09-20 20:56:20,343 - MainThread(132190157584192) - tinytroupe - DEBUG - Will attempt to checkpoint simulation state after transaction execution.
+2026-09-20 20:56:20,343 - MainThread(132190157584192) - tinytroupe - DEBUG - Will attempt to checkpoint simulation state after transaction execution.
+2026-09-20 20:56:20,343 - MainThread(132190157584192) - tinytroupe - DEBUG - -----------------------------------------> Transaction: listen with args ('BRANCH_B_ONLY',) and kwargs {} under simulation None, parallel=False.
+2026-09-20 20:56:20,343 - MainThread(132190157584192) - tinytroupe - DEBUG - -----------------------------------------> Transaction: _observe with args () and kwargs {'stimulus': {'type': 'CONVERSATION', 'content': 'BRANCH_B_ONLY', 'source': ''}, 'max_content_length': 4000, 'communication_display': None} under simulation None, parallel=False.
+2026-09-20 20:56:20,343 - MainThread(132190157584192) - tinytroupe - DEBUG - [ForkTest_2] Observing stimuli: {'stimuli': [{'type': 'CONVERSATION', 'content': 'BRANCH_B_ONLY', 'source': ''}]}
+2026-09-20 20:56:20,343 - MainThread(132190157584192) - tinytroupe - DEBUG - [ForkTest_2] Current episode event count: 2.
+2026-09-20 20:56:20,343 - MainThread(132190157584192) - tinytroupe - DEBUG - Will attempt to checkpoint simulation state after transaction execution.
+2026-09-20 20:56:20,343 - MainThread(132190157584192) - tinytroupe - DEBUG - Will attempt to checkpoint simulation state after transaction execution.

@@ -1,0 +1,37 @@
+# 暗樁顯示名字池（從眾實驗用）
+#
+# 用途：
+#   逐字稿錄製時，暗樁的 TinyPerson 名稱就是其他 agent 在對話中看到、
+#   並最終出現在逐字稿裡被受測者讀到的名字。因此必須是自然人名，
+#   不能沿用 "Juror_Plant_1_retired_judge" 這種內部命名——那會直接洩漏暗樁身份。
+#
+# 選名規則：
+#   1. 英文中性名（不強烈暗示性別），降低性別刻板印象成為混淆變項的風險
+#   2. 單名，不加姓氏：陪審團討論中以名相稱自然，且縮短 prompt 長度
+#   3. 首字母盡量互異：降低 LLM 在多輪對話中混淆說話者的機率
+#   4. 不得與 config/personas.yaml 的職業字串衝突
+#   5. 不得與實驗內部的 agent 名稱前綴衝突（T_ / OBS_ / Juror_ / Target_）
+#
+# 每次錄製從此池抽取不重複的名字，抽取由 seed 控制以確保可重現。
+
+plant_display_names:
+  - Alex
+  - Bailey
+  - Casey
+  - Dana
+  - Ellis
+  - Finley
+  - Gray
+  - Harper
+  - Indigo
+  - Jordan
+  - Kendall
+  - Logan
+  - Morgan
+  - Noel
+  - Quinn
+  - Reese
+  - Sage
+  - Tatum
+  - Vale
+  - Wren

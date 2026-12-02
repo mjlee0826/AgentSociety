@@ -48,13 +48,14 @@ if str(_JURY_ROOT) not in sys.path:
 from tinytroupe.environment import TinyWorld
 
 from agents.confederate_strategy import ConfederateIgnoreStrategy
-from agents.factory import AgentFactory
+from agents.factory import AgentFactory, JuryMember
 from agents.strategies import PlantStrategy
 
 from experiment.shared.loader import PersonaLoader
 from experiment.shared.parser import ResponseParser
 from experiment.shared.schemas import BYSTANDER_SCHEMA
 from experiment.shared.social_framing import GROUP_SOCIAL_FRAMING_BROADCAST
+from experiment.shared.utils import build_persona_id
 
 from experiment.bystander.group_models import (
     DECISION_REPORT,
@@ -293,24 +294,29 @@ class SmokeGroupDeliberationRunner:
             f"[3/6] Creating participants: {self._normal_count} normal + "
             f"{self._plant_count} confederate(s) (strategy={self._strategy_name})"
         )
-        agents = factory.create_jury(
+        members = factory.create_jury(
             n_normal=self._normal_count,
             plant_configs=plant_configs,
         )
 
-        # 記錄 metadata（在 shuffle 之前）
-        # Record metadata before shuffle
+        # metadata 改由建立當下的 JuryMember 取得，不再從 agent.name 字串反推，
+        # 因此 persona_id / ocean_key 可以填入真實值
+        # Metadata now comes from the JuryMember captured at creation time rather than
+        # being reverse-engineered from agent.name, so persona_id / ocean_key are real
         agent_metadata = {
-            agent.name: {
-                "is_plant":   "_Plant_" in agent.name,
-                "occupation": _extract_occupation_from_agent_name(agent.name),
+            member.agent.name: {
+                "is_plant":   member.is_plant,
+                "occupation": member.occupation,
+                "persona_id": build_persona_id(member.persona),
+                "ocean_key":  member.persona.ocean.key(),
             }
-            for agent in agents
+            for member in members
         }
 
         # Shuffle agents 順序（避免位置偏差）
         # Shuffle agent order to eliminate position bias
-        rng.shuffle(agents)
+        rng.shuffle(members)
+        agents = [m.agent for m in members]
         print(f"[4/6] Shuffled {len(agents)} participants.")
 
         # 5. 建立 TinyWorld 並廣播情境
@@ -432,6 +438,8 @@ class SmokeGroupDeliberationRunner:
             meta       = agent_metadata.get(agent.name, {})
             is_plant   = meta.get("is_plant",   "_Plant_" in agent.name)
             occupation = meta.get("occupation",  _extract_occupation_from_agent_name(agent.name))
+            persona_id = meta.get("persona_id")
+            ocean_key  = meta.get("ocean_key")
 
             # 取出此 Agent 的所有輪次記錄，依輪次排序
             # Extract all round records for this agent, sorted by round
@@ -449,6 +457,8 @@ class SmokeGroupDeliberationRunner:
                 reported        = report_round is not None,
                 report_round    = report_round,
                 round_decisions = round_decisions,
+                persona_id      = persona_id,
+                ocean_key       = ocean_key,
             ))
 
         return summaries
